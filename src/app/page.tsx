@@ -2,6 +2,7 @@ import { AboutSection } from "@/components/AboutSection";
 import { CrossPlatformSection } from "@/components/CrossPlatformSection";
 import { DownloadBanner } from "@/components/DownloadBanner";
 import { FeaturesBento } from "@/components/FeaturesBento";
+import { FeatureShowcase } from "@/components/FeatureShowcase";
 import { Footer } from "@/components/Footer";
 import { HeroSection } from "@/components/HeroSection";
 import { HeroVideoBanner } from "@/components/HeroVideoBanner";
@@ -20,6 +21,7 @@ export default function HomePage() {
         <HeroSection />
         <StatsStrip />
         <FeaturesBento />
+        <FeatureShowcase />
         <InteractivePreview />
         <HowItWorks />
         <CrossPlatformSection />
