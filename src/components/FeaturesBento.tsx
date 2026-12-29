@@ -4,13 +4,10 @@ import { useState } from "react";
 import { AnimatePresence, motion } from "framer-motion";
 import {
   BellRing,
-  BookOpenText,
-  CalendarClock,
   Gamepad2,
   PenTool,
   ScanText,
   Sparkles,
-  Timer,
 } from "lucide-react";
 
 const EASE = [0.22, 1, 0.36, 1] as const;
@@ -89,9 +86,8 @@ export function FeaturesBento() {
           <h2 className="text-3xl sm:text-4xl font-extrabold tracking-tight text-[#0F172A] dark:text-white leading-tight">
             Mọi công cụ cần thiết để học tiếng Nhật đều nằm trong một ứng dụng.
           </h2>
-          <p className="mt-4 text-base text-slate-600 dark:text-slate-300 leading-relaxed">
-            Thử bấm trực tiếp vào từng thẻ bên dưới để xem cách MăngJP xử lý bài học,
-            nhắc ôn thông minh và luyện viết Kanji.
+          <p className="mt-3 text-sm sm:text-base text-slate-600 dark:text-slate-300 leading-relaxed">
+            4 điểm cốt lõi giúp bạn rút ngắn thời gian chuẩn bị bài và nhớ từ vựng lâu hơn.
           </p>
         </motion.div>
 
@@ -415,57 +411,6 @@ export function FeaturesBento() {
             </div>
           </motion.div>
 
-          {/* Card 5: All-in-one Study Workspace */}
-          <motion.div
-            variants={cardVariants}
-            className="md:col-span-3 rounded-3xl bg-[#F2F5F9] dark:bg-[#111A2B] border border-slate-200 dark:border-[#263244] p-6 sm:p-7 flex flex-col lg:flex-row lg:items-center justify-between gap-6"
-          >
-            <div>
-              <h3 className="text-lg sm:text-xl font-bold tracking-tight text-[#0F172A] dark:text-white">
-                Đầy đủ trợ thủ học tập ngay bên cạnh bộ từ vựng
-              </h3>
-              <p className="mt-1.5 text-sm text-slate-600 dark:text-slate-400">
-                Không cần chuyển đổi qua lại giữa hàng chục ứng dụng rời rạc mỗi ngày.
-              </p>
-            </div>
-            <div className="grid grid-cols-1 sm:grid-cols-3 gap-3 w-full lg:w-auto">
-              {[
-                {
-                  icon: BookOpenText,
-                  title: "Từ điển & Giải bài tập AI",
-                  desc: "Tra nhanh & giải đáp tức thì",
-                },
-                {
-                  icon: CalendarClock,
-                  title: "Lịch học & Ghi chú",
-                  desc: "Sắp xếp bài học gọn gàng",
-                },
-                {
-                  icon: Timer,
-                  title: "Đồng hồ tập trung",
-                  desc: "Giữ nhịp học hiệu quả mỗi ngày",
-                },
-              ].map((item) => {
-                const Icon = item.icon;
-                return (
-                  <div
-                    key={item.title}
-                    className="flex items-start gap-3 rounded-2xl bg-white dark:bg-[#131C2E] border border-slate-200 dark:border-[#263244] px-4 py-3.5 hover:border-[#FDA4AF] dark:hover:border-[#F43F5E]/60 transition-colors"
-                  >
-                    <Icon className="w-4.5 h-4.5 text-[#E11D48] dark:text-[#F43F5E] shrink-0 mt-0.5" />
-                    <div>
-                      <div className="text-xs font-bold text-[#0F172A] dark:text-white">
-                        {item.title}
-                      </div>
-                      <div className="text-[11px] text-slate-500 dark:text-slate-400 mt-0.5">
-                        {item.desc}
-                      </div>
-                    </div>
-                  </div>
-                );
-              })}
-            </div>
-          </motion.div>
         </motion.div>
       </div>
     </section>

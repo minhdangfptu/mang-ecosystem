@@ -217,7 +217,7 @@ export function InstallGuide() {
               <div className="flex items-start gap-2.5 text-xs sm:text-sm text-slate-600 dark:text-slate-300">
                 <ShieldCheck className="w-4.5 h-4.5 text-[#10B981] shrink-0 mt-0.5" />
                 <span>
-                  Luôn tải trực tiếp từ trang GitHub Release chính thức của MăngJP.
+                  Luôn tải trực tiếp từ trang phát hành chính thức của MăngJP.
                 </span>
               </div>
               <a
@@ -226,7 +226,7 @@ export function InstallGuide() {
                 rel="noopener noreferrer"
                 className="inline-flex items-center gap-1.5 shrink-0 text-xs font-bold text-[#E11D48] dark:text-[#FDA4AF] hover:underline"
               >
-                <span>Kiểm tra trên GitHub</span>
+                <span>Xem bản phát hành</span>
                 <ExternalLink className="w-3.5 h-3.5" />
               </a>
             </div>

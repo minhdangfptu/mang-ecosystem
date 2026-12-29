@@ -134,40 +134,40 @@ export function HeroVideoBanner() {
           className="w-full h-full object-cover"
         />
 
-        {/* Minimal flat controls (zero drop shadows) */}
-        <div className="absolute bottom-3 right-3 sm:bottom-5 sm:right-6 flex flex-wrap justify-end items-center gap-1.5 sm:gap-2 z-10">
+        {/* Minimal flat controls (compact on narrow phones, comfortable on desktop) */}
+        <div className="absolute bottom-2 right-2 sm:bottom-5 sm:right-6 flex flex-wrap justify-end items-center gap-1 sm:gap-2 z-10">
           <button
             type="button"
             onClick={togglePlay}
             aria-label={playing ? "Tạm dừng video" : "Phát video"}
-            className="inline-flex items-center justify-center w-9 h-9 sm:w-10 sm:h-10 rounded-xl bg-white/90 dark:bg-[#0F172A]/85 backdrop-blur-sm border border-slate-200 dark:border-slate-700 text-[#0F172A] dark:text-white hover:bg-white dark:hover:bg-[#0F172A] transition-colors cursor-pointer"
+            className="inline-flex items-center justify-center w-8 h-8 sm:w-10 sm:h-10 rounded-lg sm:rounded-xl bg-white/90 dark:bg-[#0F172A]/85 backdrop-blur-sm border border-slate-200 dark:border-slate-700 text-[#0F172A] dark:text-white hover:bg-white dark:hover:bg-[#0F172A] transition-colors cursor-pointer"
           >
-            {playing ? <Pause className="w-4 h-4" /> : <Play className="w-4 h-4" />}
+            {playing ? <Pause className="w-3.5 h-3.5 sm:w-4 sm:h-4" /> : <Play className="w-3.5 h-3.5 sm:w-4 sm:h-4" />}
           </button>
 
           <button
             type="button"
             onClick={restartVideo}
             aria-label="Xem lại từ đầu"
-            className="inline-flex items-center justify-center w-9 h-9 sm:w-10 sm:h-10 rounded-xl bg-white/90 dark:bg-[#0F172A]/85 backdrop-blur-sm border border-slate-200 dark:border-slate-700 text-[#0F172A] dark:text-white hover:bg-white dark:hover:bg-[#0F172A] transition-colors cursor-pointer"
+            className="inline-flex items-center justify-center w-8 h-8 sm:w-10 sm:h-10 rounded-lg sm:rounded-xl bg-white/90 dark:bg-[#0F172A]/85 backdrop-blur-sm border border-slate-200 dark:border-slate-700 text-[#0F172A] dark:text-white hover:bg-white dark:hover:bg-[#0F172A] transition-colors cursor-pointer"
           >
-            <RotateCcw className="w-4 h-4" />
+            <RotateCcw className="w-3.5 h-3.5 sm:w-4 sm:h-4" />
           </button>
 
           <button
             type="button"
             onClick={toggleVoice}
             aria-label={voiceOn && !muted ? "Tắt giọng nói (chỉ giữ nhạc nền)" : "Bật giọng nói"}
-            className="inline-flex items-center gap-1.5 h-9 sm:h-10 px-3 rounded-xl bg-white/90 dark:bg-[#0F172A]/85 backdrop-blur-sm border border-slate-200 dark:border-slate-700 text-[#0F172A] dark:text-white hover:bg-white dark:hover:bg-[#0F172A] text-xs font-semibold transition-colors cursor-pointer"
+            className="inline-flex items-center gap-1.5 h-8 sm:h-10 px-2.5 sm:px-3 rounded-lg sm:rounded-xl bg-white/90 dark:bg-[#0F172A]/85 backdrop-blur-sm border border-slate-200 dark:border-slate-700 text-[#0F172A] dark:text-white hover:bg-white dark:hover:bg-[#0F172A] text-xs font-semibold transition-colors cursor-pointer"
           >
             {voiceOn && !muted ? (
               <>
-                <Mic className="w-4 h-4 text-[#10B981]" />
+                <Mic className="w-3.5 h-3.5 sm:w-4 sm:h-4 text-[#10B981]" />
                 <span className="hidden sm:inline">Tắt giọng</span>
               </>
             ) : (
               <>
-                <MicOff className="w-4 h-4 text-slate-400" />
+                <MicOff className="w-3.5 h-3.5 sm:w-4 sm:h-4 text-slate-400" />
                 <span className="hidden sm:inline">Chỉ nhạc</span>
               </>
             )}
@@ -177,7 +177,7 @@ export function HeroVideoBanner() {
             type="button"
             onClick={toggleMute}
             aria-label={muted ? "Bật âm thanh" : "Tắt âm thanh"}
-            className={`inline-flex items-center gap-1.5 h-9 sm:h-10 px-3 sm:px-3.5 rounded-xl backdrop-blur-sm border text-xs font-semibold transition-colors cursor-pointer ${
+            className={`inline-flex items-center gap-1.5 h-8 sm:h-10 px-2.5 sm:px-3.5 rounded-lg sm:rounded-xl backdrop-blur-sm border text-xs font-semibold transition-colors cursor-pointer ${
               muted
                 ? "bg-[#E11D48] border-[#E11D48] text-white hover:bg-[#BE123C]"
                 : "bg-white/90 dark:bg-[#0F172A]/85 border-slate-200 dark:border-slate-700 text-[#0F172A] dark:text-white hover:bg-white"
@@ -185,12 +185,12 @@ export function HeroVideoBanner() {
           >
             {muted ? (
               <>
-                <VolumeX className="w-4 h-4" />
+                <VolumeX className="w-3.5 h-3.5 sm:w-4 sm:h-4" />
                 <span className="hidden sm:inline">Bật tiếng</span>
               </>
             ) : (
               <>
-                <Volume2 className="w-4 h-4" />
+                <Volume2 className="w-3.5 h-3.5 sm:w-4 sm:h-4" />
                 <span className="hidden sm:inline">Tắt tiếng</span>
               </>
             )}

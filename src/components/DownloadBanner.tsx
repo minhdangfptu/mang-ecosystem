@@ -54,7 +54,7 @@ export function DownloadBanner() {
 
               <div className="mt-6 flex items-center gap-2 text-xs text-slate-400">
                 <ShieldCheck className="w-4 h-4 text-[#10B981] shrink-0" />
-                <span>Không quảng cáo · Riêng tư · Cập nhật trực tiếp từ GitHub</span>
+                <span>Không quảng cáo · Riêng tư · Cập nhật trực tiếp từ trang phát hành chính thức</span>
               </div>
             </div>
 
@@ -95,7 +95,7 @@ export function DownloadBanner() {
               </div>
 
               <a
-                href="#huong-dan-cai-dat"
+                href="/download#huong-dan-cai-dat"
                 className="text-center text-xs text-amber-300 hover:text-amber-200 transition-colors pt-1"
               >
                 Bị Windows chặn khi cài? Xem hướng dẫn →
@@ -106,7 +106,7 @@ export function DownloadBanner() {
                 rel="noopener noreferrer"
                 className="text-center text-xs text-slate-400 hover:text-white transition-colors"
               >
-                Xem chi tiết bản phát hành trên GitHub →
+                Xem chi tiết bản phát hành mới nhất →
               </a>
             </div>
           </div>

@@ -1,14 +1,8 @@
-import { AboutSection } from "@/components/AboutSection";
-import { CrossPlatformSection } from "@/components/CrossPlatformSection";
 import { DownloadBanner } from "@/components/DownloadBanner";
-import { FeaturesBento } from "@/components/FeaturesBento";
-import { FeatureShowcase } from "@/components/FeatureShowcase";
 import { Footer } from "@/components/Footer";
 import { HeroSection } from "@/components/HeroSection";
 import { HeroVideoBanner } from "@/components/HeroVideoBanner";
-import { HowItWorks } from "@/components/HowItWorks";
-import { InstallGuide } from "@/components/InstallGuide";
-import { InteractivePreview } from "@/components/InteractivePreview";
+import { HomeOverviewCards } from "@/components/HomeOverviewCards";
 import { Navbar } from "@/components/Navbar";
 import { StatsStrip } from "@/components/StatsStrip";
 
@@ -20,14 +14,8 @@ export default function HomePage() {
         <HeroVideoBanner />
         <HeroSection />
         <StatsStrip />
-        <FeaturesBento />
-        <FeatureShowcase />
-        <InteractivePreview />
-        <HowItWorks />
-        <CrossPlatformSection />
-        <AboutSection />
+        <HomeOverviewCards />
         <DownloadBanner />
-        <InstallGuide />
       </main>
       <Footer />
     </div>

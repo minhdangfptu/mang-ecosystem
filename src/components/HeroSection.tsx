@@ -113,7 +113,7 @@ export function HeroSection() {
 
             <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-3 w-full sm:w-auto pt-1">
               <motion.a
-                href="#tai-app"
+                href="/download"
                 whileTap={{ scale: 0.97 }}
                 className="inline-flex items-center justify-center gap-2.5 rounded-xl bg-[#E11D48] hover:bg-[#BE123C] dark:bg-[#F43F5E] dark:hover:bg-[#E11D48] text-white font-semibold px-6 py-3.5 text-sm sm:text-base transition-colors"
               >
@@ -123,7 +123,7 @@ export function HeroSection() {
               </motion.a>
 
               <motion.a
-                href="#hoc-thu"
+                href="/try-it"
                 whileTap={{ scale: 0.97 }}
                 className="inline-flex items-center justify-center gap-2 rounded-xl bg-white dark:bg-[#131C2E] hover:bg-slate-50 dark:hover:bg-[#1E293B] text-[#0F172A] dark:text-white border border-slate-200/90 dark:border-[#263244] font-semibold px-5 py-3.5 text-sm sm:text-base transition-colors"
               >
@@ -226,31 +226,34 @@ export function HeroSection() {
               </div>
 
               <div className="p-4 sm:p-5">
-                <AnimatePresence mode="wait">
+                <div style={{ perspective: 1400 }} className="w-full">
                   <motion.button
-                    key={`${card.term}-${flipped}`}
+                    key={card.term}
                     type="button"
-                    initial={{ opacity: 0, y: 8, scale: 0.99 }}
-                    animate={{ opacity: 1, y: 0, scale: 1 }}
-                    exit={{ opacity: 0, y: -8, scale: 0.99 }}
-                    transition={{ duration: 0.2, ease: EASE }}
                     onClick={() => setFlipped((f) => !f)}
+                    animate={{ rotateY: flipped ? 180 : 0 }}
+                    transition={{ duration: 0.55, ease: EASE }}
+                    style={{ transformStyle: "preserve-3d" }}
                     aria-label="Lật thẻ flashcard mẫu"
-                    className="group relative w-full text-left rounded-2xl border border-slate-200 dark:border-[#263244] bg-[#F8FAFC] dark:bg-[#0B1120] hover:border-[#FDA4AF] dark:hover:border-[#F43F5E]/70 transition-colors p-6 sm:p-7 min-h-[245px] flex flex-col justify-between cursor-pointer"
+                    className="group relative grid w-full min-h-[255px] text-left cursor-pointer focus:outline-none"
                   >
-                    <div className="flex items-center justify-between w-full">
-                      <span className="text-[11px] font-bold uppercase tracking-wider text-slate-400">
-                        {flipped ? "Mặt sau · Nghĩa & Mẹo nhớ" : `Mặt trước · ${activeTab}`}
-                      </span>
-                      <span className="inline-flex items-center gap-1 text-[11px] font-semibold text-[#E11D48] dark:text-[#FDA4AF]">
-                        <RotateCw className="w-3.5 h-3.5 transition-transform group-hover:rotate-45" />
-                        {flipped ? "Xem mặt trước" : "Chạm để lật"}
-                      </span>
-                    </div>
+                    {/* FRONT FACE */}
+                    <div
+                      style={{ backfaceVisibility: "hidden", WebkitBackfaceVisibility: "hidden" }}
+                      className="col-start-1 row-start-1 rounded-2xl border border-slate-200 dark:border-[#263244] bg-[#F8FAFC] dark:bg-[#0B1120] hover:border-[#FDA4AF] dark:hover:border-[#F43F5E]/70 transition-colors p-4 sm:p-7 flex flex-col justify-between"
+                    >
+                      <div className="flex items-center justify-between w-full">
+                        <span className="text-[11px] font-bold uppercase tracking-wider text-slate-400">
+                          Mặt trước · {activeTab}
+                        </span>
+                        <span className="inline-flex items-center gap-1 text-[11px] font-semibold text-[#E11D48] dark:text-[#FDA4AF]">
+                          <RotateCw className="w-3.5 h-3.5 transition-transform group-hover:rotate-45" />
+                          Chạm để lật
+                        </span>
+                      </div>
 
-                    {!flipped ? (
                       <div className="my-4 text-center flex flex-col items-center gap-2">
-                        <span className="font-jp text-7xl sm:text-8xl font-bold text-[#0F172A] dark:text-white leading-none">
+                        <span className="font-jp text-6xl sm:text-8xl font-bold text-[#0F172A] dark:text-white leading-none">
                           {card.term}
                         </span>
                         <div className="inline-flex items-center gap-1.5 text-sm font-medium text-slate-500 dark:text-slate-400 mt-1">
@@ -258,10 +261,37 @@ export function HeroSection() {
                           <span className="font-jp">{card.reading}</span>
                         </div>
                       </div>
-                    ) : (
+
+                      <div className="flex items-center justify-between pt-2 border-t border-slate-200/70 dark:border-[#263244] text-[11px] text-slate-400">
+                        <span>Bấm nút đánh giá bên dưới để sang thẻ tiếp</span>
+                        <span className="font-semibold text-slate-600 dark:text-slate-300">
+                          {cardIdx + 1} / {HERO_CARDS.length}
+                        </span>
+                      </div>
+                    </div>
+
+                    {/* BACK FACE */}
+                    <div
+                      style={{
+                        backfaceVisibility: "hidden",
+                        WebkitBackfaceVisibility: "hidden",
+                        transform: "rotateY(180deg)",
+                      }}
+                      className="col-start-1 row-start-1 rounded-2xl border border-[#FDA4AF] dark:border-[#F43F5E]/70 bg-[#F8FAFC] dark:bg-[#0B1120] transition-colors p-4 sm:p-7 flex flex-col justify-between"
+                    >
+                      <div className="flex items-center justify-between w-full">
+                        <span className="text-[11px] font-bold uppercase tracking-wider text-[#E11D48] dark:text-[#FDA4AF]">
+                          Mặt sau · Nghĩa &amp; Mẹo nhớ
+                        </span>
+                        <span className="inline-flex items-center gap-1 text-[11px] font-semibold text-[#E11D48] dark:text-[#FDA4AF]">
+                          <RotateCw className="w-3.5 h-3.5" />
+                          Xem mặt trước
+                        </span>
+                      </div>
+
                       <div className="my-3 flex flex-col gap-3">
                         <div className="flex items-baseline gap-2.5 flex-wrap">
-                          <span className="text-2xl font-extrabold text-[#0F172A] dark:text-white">
+                          <span className="text-xl sm:text-2xl font-extrabold text-[#0F172A] dark:text-white">
                             {card.meaning}
                           </span>
                           <span className="text-xs font-bold px-2 py-0.5 rounded-md bg-slate-200/70 dark:bg-[#1E293B] text-slate-700 dark:text-slate-300">
@@ -286,16 +316,16 @@ export function HeroSection() {
                           — {card.exampleVi}
                         </div>
                       </div>
-                    )}
 
-                    <div className="flex items-center justify-between pt-2 border-t border-slate-200/70 dark:border-[#263244] text-[11px] text-slate-400">
-                      <span>Bấm nút đánh giá bên dưới để sang thẻ tiếp</span>
-                      <span className="font-semibold text-slate-600 dark:text-slate-300">
-                        {cardIdx + 1} / {HERO_CARDS.length}
-                      </span>
+                      <div className="flex items-center justify-between pt-2 border-t border-slate-200/70 dark:border-[#263244] text-[11px] text-slate-400">
+                        <span>Bấm nút đánh giá bên dưới để sang thẻ tiếp</span>
+                        <span className="font-semibold text-slate-600 dark:text-slate-300">
+                          {cardIdx + 1} / {HERO_CARDS.length}
+                        </span>
+                      </div>
                     </div>
                   </motion.button>
-                </AnimatePresence>
+                </div>
 
                 <div className="grid grid-cols-2 sm:grid-cols-4 gap-2 mt-3.5">
                   {[
