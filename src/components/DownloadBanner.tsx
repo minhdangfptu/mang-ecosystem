@@ -4,6 +4,9 @@ import { motion } from "framer-motion";
 import { Download, Laptop, ShieldCheck, Smartphone } from "lucide-react";
 
 import {
+  ANDROID_DOWNLOAD_URL,
+  ANDROID_FILE_SIZE,
+  ANDROID_VERSION,
   RELEASE_PAGE_URL,
   RELEASE_VERSION,
   WINDOWS_DOWNLOAD_URL,
@@ -76,23 +79,22 @@ export function DownloadBanner() {
                 <Download className="w-4 h-4 shrink-0" />
               </motion.a>
 
-              <div
-                aria-disabled="true"
-                className="inline-flex items-center justify-between gap-3 rounded-2xl bg-white/5 border border-dashed border-white/20 text-white/75 px-5 py-4 cursor-not-allowed select-none"
+              <motion.a
+                href={ANDROID_DOWNLOAD_URL}
+                whileTap={{ scale: 0.97 }}
+                className="inline-flex items-center justify-between gap-3 rounded-2xl bg-white/10 hover:bg-white/15 border border-white/15 text-white px-5 py-4 transition-colors"
               >
                 <div className="flex items-center gap-3">
-                  <Smartphone className="w-5 h-5 shrink-0 opacity-70" />
+                  <Smartphone className="w-5 h-5 shrink-0" />
                   <div className="text-left leading-tight">
-                    <div className="text-sm font-bold">Android</div>
-                    <div className="text-[11px] text-slate-400">
-                      Coming soon
+                    <div className="text-sm font-bold">Android (.apk)</div>
+                    <div className="text-[11px] text-slate-300">
+                      {ANDROID_VERSION} · {ANDROID_FILE_SIZE}
                     </div>
                   </div>
                 </div>
-                <span className="shrink-0 text-[10px] font-bold uppercase tracking-wider px-2 py-0.5 rounded-full bg-white/10 text-slate-300">
-                  Sắp ra mắt
-                </span>
-              </div>
+                <Download className="w-4 h-4 shrink-0" />
+              </motion.a>
 
               <a
                 href="/download#huong-dan-cai-dat"

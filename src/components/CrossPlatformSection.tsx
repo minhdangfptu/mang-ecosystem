@@ -9,6 +9,8 @@ import {
   Smartphone,
 } from "lucide-react";
 import {
+  ANDROID_DOWNLOAD_URL,
+  ANDROID_FILE_SIZE,
   WINDOWS_DOWNLOAD_URL,
   WINDOWS_FILE_SIZE,
 } from "@/data/releases";
@@ -81,25 +83,24 @@ export function CrossPlatformSection() {
                 <Download className="w-4 h-4 text-slate-400 shrink-0" />
               </motion.a>
 
-              <div
-                aria-disabled="true"
-                className="inline-flex items-center justify-between gap-2.5 rounded-2xl bg-slate-100/80 dark:bg-[#131C2E]/60 border border-dashed border-slate-300 dark:border-[#334155] px-4 py-3.5 opacity-80 cursor-not-allowed select-none"
+              <motion.a
+                href={ANDROID_DOWNLOAD_URL}
+                whileTap={{ scale: 0.97 }}
+                className="inline-flex items-center justify-between gap-2.5 rounded-2xl bg-[#FAFAFA] dark:bg-[#131C2E] hover:bg-[#FFF1F2] dark:hover:bg-[#4C0519]/50 border border-slate-200/90 dark:border-[#263244] hover:border-[#FECDD3] dark:hover:border-[#9F1239] px-4 py-3.5 transition-colors"
               >
                 <div className="flex items-center gap-2.5 min-w-0">
-                  <Smartphone className="w-4.5 h-4.5 text-slate-400 shrink-0" />
+                  <Smartphone className="w-4.5 h-4.5 text-[#E11D48] dark:text-[#FDA4AF] shrink-0" />
                   <div className="min-w-0">
-                    <div className="text-xs font-bold text-slate-600 dark:text-slate-300 truncate">
-                      Android
+                    <div className="text-xs font-bold text-[#0F172A] dark:text-white truncate">
+                      Tải bản Android
                     </div>
-                    <div className="text-[11px] text-slate-400 dark:text-slate-500">
-                      Coming soon
+                    <div className="text-[11px] text-slate-500 dark:text-slate-400">
+                      .apk · {ANDROID_FILE_SIZE}
                     </div>
                   </div>
                 </div>
-                <span className="shrink-0 text-[10px] font-bold uppercase tracking-wider px-2 py-0.5 rounded-full bg-slate-200/80 dark:bg-[#1E293B] text-slate-500 dark:text-slate-400">
-                  Sắp ra mắt
-                </span>
-              </div>
+                <Download className="w-4 h-4 text-slate-400 shrink-0" />
+              </motion.a>
             </div>
           </motion.div>
 

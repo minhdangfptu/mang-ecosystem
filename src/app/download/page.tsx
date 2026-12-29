@@ -10,7 +10,7 @@ import { RELEASE_VERSION } from "@/data/releases";
 export const metadata: Metadata = {
   title: `Tải xuống ${RELEASE_VERSION} — MăngJP`,
   description:
-    "Tải xuống MăngJP phiên bản mới nhất cho máy tính Windows, xem thông tin bản Android sắp ra mắt và hướng dẫn cài đặt chi tiết.",
+    "Tải xuống MăngJP phiên bản mới nhất cho máy tính Windows và điện thoại Android, kèm hướng dẫn cài đặt chi tiết.",
 };
 
 export default function DownloadPage() {
