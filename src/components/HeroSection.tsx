@@ -18,6 +18,7 @@ import {
   RELEASE_PAGE_URL,
   WINDOWS_DOWNLOAD_URL,
   WINDOWS_FILE_SIZE,
+  WINDOWS_VERSION,
 } from "@/data/releases";
 
 const EASE = [0.22, 1, 0.36, 1] as const;
@@ -96,7 +97,7 @@ export function HeroSection() {
               className="inline-flex items-center gap-2 rounded-full bg-[#FFF1F2] dark:bg-[#4C0519]/70 border border-[#FECDD3] dark:border-[#9F1239] px-3.5 py-1.5 text-xs font-semibold text-[#BE123C] dark:text-[#FDA4AF] hover:bg-[#FFE4E6] dark:hover:bg-[#4C0519] transition-colors"
             >
               <Sparkles className="w-3.5 h-3.5 text-[#E11D48] dark:text-[#FDA4AF]" />
-              <span>Phiên bản v1.12.4 · Tích hợp AI miễn phí</span>
+              <span>Phiên bản {WINDOWS_VERSION} · Tích hợp AI miễn phí</span>
             </a>
 
             <h1 className="text-[2.25rem] sm:text-5xl lg:text-[3.35rem] font-extrabold tracking-[-0.03em] leading-[1.12] text-[#0F172A] dark:text-white">

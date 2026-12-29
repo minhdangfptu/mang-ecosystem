@@ -1,4 +1,4 @@
-const RELEASE_URL = "https://github.com/minhdangfptu/MangJP/releases/tag/v1.12.4";
+import { RELEASE_PAGE_URL, RELEASE_VERSION } from "@/data/releases";
 
 export function Footer() {
   return (
@@ -41,19 +41,19 @@ export function Footer() {
               Về chúng tôi
             </a>
             <a
-              href={RELEASE_URL}
+              href={RELEASE_PAGE_URL}
               target="_blank"
               rel="noopener noreferrer"
               className="hover:text-[#E11D48] dark:hover:text-[#FDA4AF] transition-colors"
             >
-              Tải v1.12.4
+              Tải {RELEASE_VERSION}
             </a>
           </div>
         </div>
 
         <div className="mt-10 pt-6 border-t border-slate-100 dark:border-[#263244] flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-400 dark:text-slate-500">
           <span>© 2026 MăngJP · Măng Định Ecosystems.</span>
-          <span>Phiên bản v1.12.4 · Windows &amp; Android</span>
+          <span>Phiên bản {RELEASE_VERSION} · Windows &amp; Android</span>
         </div>
       </div>
     </footer>
