@@ -8,6 +8,7 @@ import { ThemeToggle } from "@/components/ThemeToggle";
 
 const NAV_LINKS = [
   { href: "#tinh-nang", label: "Tính năng" },
+  { href: "#tat-ca-tinh-nang", label: "Chức năng" },
   { href: "#hoc-thu", label: "Học thử" },
   { href: "#da-nen-tang", label: "Đa nền tảng" },
   { href: "#ve-chung-toi", label: "Về chúng tôi" },

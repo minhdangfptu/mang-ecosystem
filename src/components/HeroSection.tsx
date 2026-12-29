@@ -16,8 +16,6 @@ import {
 } from "lucide-react";
 import {
   RELEASE_PAGE_URL,
-  WINDOWS_DOWNLOAD_URL,
-  WINDOWS_FILE_SIZE,
   WINDOWS_VERSION,
 } from "@/data/releases";
 
@@ -115,12 +113,12 @@ export function HeroSection() {
 
             <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-3 w-full sm:w-auto pt-1">
               <motion.a
-                href={WINDOWS_DOWNLOAD_URL}
+                href="#tai-app"
                 whileTap={{ scale: 0.97 }}
                 className="inline-flex items-center justify-center gap-2.5 rounded-xl bg-[#E11D48] hover:bg-[#BE123C] dark:bg-[#F43F5E] dark:hover:bg-[#E11D48] text-white font-semibold px-6 py-3.5 text-sm sm:text-base transition-colors"
               >
                 <Laptop className="w-4.5 h-4.5" />
-                <span>Tải cho Windows ({WINDOWS_FILE_SIZE})</span>
+                <span>Tải xuống miễn phí</span>
                 <ArrowRight className="w-4 h-4" />
               </motion.a>
 
