@@ -95,10 +95,16 @@ export function DownloadBanner() {
               </div>
 
               <a
+                href="#huong-dan-cai-dat"
+                className="text-center text-xs text-amber-300 hover:text-amber-200 transition-colors pt-1"
+              >
+                Bị Windows chặn khi cài? Xem hướng dẫn →
+              </a>
+              <a
                 href={RELEASE_PAGE_URL}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="text-center text-xs text-slate-400 hover:text-white transition-colors pt-1"
+                className="text-center text-xs text-slate-400 hover:text-white transition-colors"
               >
                 Xem chi tiết bản phát hành trên GitHub →
               </a>

@@ -6,6 +6,7 @@ import { Footer } from "@/components/Footer";
 import { HeroSection } from "@/components/HeroSection";
 import { HeroVideoBanner } from "@/components/HeroVideoBanner";
 import { HowItWorks } from "@/components/HowItWorks";
+import { InstallGuide } from "@/components/InstallGuide";
 import { InteractivePreview } from "@/components/InteractivePreview";
 import { Navbar } from "@/components/Navbar";
 import { StatsStrip } from "@/components/StatsStrip";
@@ -24,6 +25,7 @@ export default function HomePage() {
         <CrossPlatformSection />
         <AboutSection />
         <DownloadBanner />
+        <InstallGuide />
       </main>
       <Footer />
     </div>
