@@ -101,6 +101,26 @@ export function CrossPlatformSection() {
                 </div>
                 <Download className="w-4 h-4 text-slate-400 shrink-0" />
               </motion.a>
+
+              <div
+                aria-disabled="true"
+                className="sm:col-span-2 inline-flex items-center justify-between gap-2.5 rounded-2xl bg-slate-100/80 dark:bg-[#131C2E]/60 border border-dashed border-slate-300 dark:border-[#334155] px-4 py-3.5 opacity-80 cursor-not-allowed select-none"
+              >
+                <div className="flex items-center gap-2.5 min-w-0">
+                  <Smartphone className="w-4.5 h-4.5 text-slate-400 shrink-0" />
+                  <div className="min-w-0">
+                    <div className="text-xs font-bold text-slate-600 dark:text-slate-300 truncate">
+                      iOS (iPhone / iPad)
+                    </div>
+                    <div className="text-[11px] text-slate-400 dark:text-slate-500">
+                      Coming soon
+                    </div>
+                  </div>
+                </div>
+                <span className="shrink-0 text-[10px] font-bold uppercase tracking-wider px-2 py-0.5 rounded-full bg-slate-200/80 dark:bg-[#1E293B] text-slate-500 dark:text-slate-400">
+                  Sắp ra mắt
+                </span>
+              </div>
             </div>
           </motion.div>
 

@@ -96,6 +96,24 @@ export function DownloadBanner() {
                 <Download className="w-4 h-4 shrink-0" />
               </motion.a>
 
+              <div
+                aria-disabled="true"
+                className="inline-flex items-center justify-between gap-3 rounded-2xl bg-white/5 border border-dashed border-white/20 text-white/75 px-5 py-4 cursor-not-allowed select-none"
+              >
+                <div className="flex items-center gap-3">
+                  <Smartphone className="w-5 h-5 shrink-0 opacity-70" />
+                  <div className="text-left leading-tight">
+                    <div className="text-sm font-bold">iOS</div>
+                    <div className="text-[11px] text-slate-400">
+                      Coming soon
+                    </div>
+                  </div>
+                </div>
+                <span className="shrink-0 text-[10px] font-bold uppercase tracking-wider px-2 py-0.5 rounded-full bg-white/10 text-slate-300">
+                  Sắp ra mắt
+                </span>
+              </div>
+
               <a
                 href="/download#huong-dan-cai-dat"
                 className="text-center text-xs text-amber-300 hover:text-amber-200 transition-colors pt-1"
